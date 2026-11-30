@@ -17,10 +17,12 @@ const ENDPOINT = "https://api.emailjs.com/api/v1.0/email/send";
 export const FORMS_INBOX = "kasun@letsfly.lk";
 
 // Read one by one: Next.js only inlines `process.env.NEXT_PUBLIC_*` when written out in full.
+// The defaults are the live Let's Fly EmailJS account, so a build without these variables (such as
+// the VPS behind letsfly.lk) still sends. They aren't secrets: the browser receives them either way.
 const config = {
-  serviceId: process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID,
-  templateId: process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID,
-  publicKey: process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY,
+  serviceId: process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID || "service_cj30p1c",
+  templateId: process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID || "template_yqnieck",
+  publicKey: process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY || "iK6gWxTRJVTQtOq8h",
 };
 
 export type FormEmail = {
