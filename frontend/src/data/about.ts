@@ -66,33 +66,38 @@ export type TeamMember = {
   phone?: string;
 };
 
-// Names, numbers and desk emails from the department contacts on letsfly.lk. The old site gives
-// no job titles or personal emails, so roles describe the desk and emails are the shared desk inbox.
+// Names and designations from Let's Fly's staff list. Numbers and desk emails are the department
+// contacts from the old letsfly.lk; members without their own listed contact are left without one.
 // Kasun's number is also the 24-hour customer service line.
 export const team: { department: string; members: TeamMember[] }[] = [
   {
     department: "Leadership",
     members: [
-      { name: "Kasun Bulathsinhala", role: "Chief Executive Officer", email: "inquiry@letsfly.lk", phone: "+94 77 831 6020" },
+      { name: "Kasun Bulathsinhala", role: "CEO & Managing Director", email: "kasun@letsfly.lk", phone: "+94 77 831 6020" },
     ],
   },
   {
-    department: "Visa Services",
+    department: "Ticketing & Airfares",
     members: [
-      { name: "Chathuri", role: "Visa Consultant", email: "inquiry@letsfly.lk", phone: "+94 70 438 3933" },
-      { name: "Lakmini", role: "Visa Consultant", email: "inquiry@letsfly.lk", phone: "+94 71 746 6383" },
+      { name: "Mihiran Abeysekara", role: "Head of Ticketing & Airfares", email: "bookings@letsfly.lk", phone: "+94 71 746 6343" },
+      { name: "Hiruni Senarathne", role: "Executive - Ticketing & Airfares", email: "bookings@letsfly.lk" },
     ],
   },
   {
-    department: "Air Ticketing & Reservations",
+    department: "Visa & Consular Services",
     members: [
-      { name: "Mihiran", role: "Ticketing & Reservations", email: "bookings@letsfly.lk", phone: "+94 71 746 6343" },
-      { name: "Tharushi", role: "Ticketing & Reservations", email: "bookings@letsfly.lk", phone: "+94 70 484 5520" },
+      { name: "Lakmini Jayaratne", role: "Head of Visa & Consular Services", email: "inquiry@letsfly.lk", phone: "+94 71 746 6383" },
     ],
   },
   {
-    department: "Inbound & Outbound Tours",
-    members: [{ name: "Dishani", role: "Tours Consultant", email: "tours@letsfly.lk", phone: "+94 71 746 6342" }],
+    department: "Outbound Tours & Holidays",
+    members: [
+      { name: "Deshani Gamage", role: "Head of Outbound Tours & Holidays", email: "tours@letsfly.lk", phone: "+94 71 746 6342" },
+    ],
+  },
+  {
+    department: "Finance",
+    members: [{ name: "A Florida", role: "Head of Finance" }],
   },
 ];
 
