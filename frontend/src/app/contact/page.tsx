@@ -36,6 +36,7 @@ export default async function ContactPage() {
     <>
       <PageHero
         crumbs={[{ label: "Home", href: "/" }, { label: "Contact Us" }]}
+        image="/images/banners/contact.webp"
         eyebrow="Contact us"
         title="Let's plan your next trip together today"
         sub="Call, message or visit our office for flights, visas and tours. We usually reply within two working hours."
