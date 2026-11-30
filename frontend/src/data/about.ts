@@ -79,25 +79,25 @@ export const team: { department: string; members: TeamMember[] }[] = [
   {
     department: "Ticketing & Airfares",
     members: [
-      { name: "Mihiran Abeysekara", role: "Head of Ticketing & Airfares", email: "bookings@letsfly.lk", phone: "+94 71 746 6343" },
+      { name: "Mihiran Abeysekara", photo: "/images/team/mihiran-abeysekara.webp", role: "Head of Ticketing & Airfares", email: "bookings@letsfly.lk", phone: "+94 71 746 6343" },
       { name: "Hiruni Senarathne", role: "Executive - Ticketing & Airfares", email: "bookings@letsfly.lk" },
     ],
   },
   {
     department: "Visa & Consular Services",
     members: [
-      { name: "Lakmini Jayaratne", role: "Head of Visa & Consular Services", email: "inquiry@letsfly.lk", phone: "+94 71 746 6383" },
+      { name: "Lakmini Jayaratne", photo: "/images/team/lakmini-jayaratne.webp", role: "Head of Visa & Consular Services", email: "inquiry@letsfly.lk", phone: "+94 71 746 6383" },
     ],
   },
   {
     department: "Outbound Tours & Holidays",
     members: [
-      { name: "Deshani Gamage", role: "Head of Outbound Tours & Holidays", email: "tours@letsfly.lk", phone: "+94 71 746 6342" },
+      { name: "Deshani Gamage", photo: "/images/team/deshani-gamage.webp", role: "Head of Outbound Tours & Holidays", email: "tours@letsfly.lk", phone: "+94 71 746 6342" },
     ],
   },
   {
     department: "Finance",
-    members: [{ name: "A Florida", role: "Head of Finance" }],
+    members: [{ name: "A Florida", photo: "/images/team/a-florida.webp", role: "Head of Finance" }],
   },
 ];
 
