@@ -37,7 +37,7 @@ export default async function AboutPage() {
     <>
       {/* 1. Hero */}
       <section className="on-dark relative overflow-hidden bg-navy-900">
-        <Image src="/images/hero/dubai.jpg" alt="" fill preload sizes="100vw" className="animate-zoom object-cover" />
+        <Image src="/images/banners/about.webp" alt="" fill preload sizes="100vw" className="animate-zoom object-cover" />
         <div className={`absolute inset-0 ${gradient}`} />
         <Container className="relative flex min-h-[480px] flex-col justify-center gap-5 py-14 text-white sm:min-h-[640px] lg:min-h-[660px]">
           <Breadcrumb items={[{ label: "Home", href: "/" }, { label: "About Us" }]} onDark />
