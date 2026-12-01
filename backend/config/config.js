@@ -6,7 +6,9 @@ const config = {
   mongoUri: process.env.MONGO_URI,
   jwtSecret: process.env.JWT_SECRET,
   jwtExpiresIn: process.env.JWT_EXPIRES_IN || '15m',
-  frontendUrl: process.env.FRONTEND_URL || 'http://localhost:3000',
+  frontendUrls: (process.env.FRONTEND_URL || 'http://localhost:3000')
+  .split(',')
+  .map(url => url.trim()),
   cookieDomain: process.env.COOKIE_DOMAIN || undefined,
   r2: {
     accountId: process.env.R2_ACCOUNT_ID || '',
