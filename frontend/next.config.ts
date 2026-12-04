@@ -1,6 +1,8 @@
 import type { NextConfig } from "next";
+import { oldLinks } from "./src/data/old-links";
 
 const nextConfig: NextConfig = {
+  redirects: async () => oldLinks,
   // Keeps test addresses (vercel.app, karalliyaddaone.tech) and the CMS out of Google.
   headers: async () => [
     {
