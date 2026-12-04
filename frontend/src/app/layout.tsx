@@ -8,6 +8,7 @@ import { RouteTransition } from "@/components/layout/RouteTransition";
 import { MobileReveal } from "@/components/layout/MobileReveal";
 import { InquiryProvider } from "@/components/inquiry/InquiryProvider";
 import { ConsentProvider } from "@/components/consent/ConsentProvider";
+import { siteUrl } from "@/data/site";
 import { ThemeProvider } from "./theme-provider";
 import "./globals.css";
 
@@ -34,6 +35,9 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
+  // "./" is the current page, so every page names its own letsfly.lk address as the real one.
+  alternates: { canonical: "./" },
   title: {
     default: "Sri Lanka Travel Agency | Flights, Tours & Visas | Let's Fly",
     template: "%s | Let's Fly",

@@ -1,6 +1,14 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Keeps test addresses (vercel.app, karalliyaddaone.tech) and the CMS out of Google.
+  headers: async () => [
+    {
+      source: "/:path*",
+      missing: [{ type: "host", value: "(www\\.)?letsfly\\.lk" }],
+      headers: [{ key: "X-Robots-Tag", value: "noindex" }],
+    },
+  ],
   images: {
     remotePatterns: [
       {

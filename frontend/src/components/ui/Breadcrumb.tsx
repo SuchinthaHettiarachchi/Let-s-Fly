@@ -1,10 +1,8 @@
 import Link from "next/link";
+import { siteUrl } from "@/data/site";
 import { Icon } from "./Icon";
 
 export type Crumb = { label: string; href?: string };
-
-// Vercel sets this to the custom domain once one is attached.
-const siteUrl = `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL ?? "letsfly.lk"}`;
 
 export function Breadcrumb({ items, onDark = false }: { items: Crumb[]; onDark?: boolean }) {
   const muted = onDark ? "text-white/90 hover:text-sun-400" : "text-ink-400 hover:text-ocean-600";

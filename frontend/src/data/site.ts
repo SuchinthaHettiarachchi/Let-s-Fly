@@ -1,3 +1,6 @@
+/** The public address. Canonical links, the sitemap and structured data all use it. */
+export const siteUrl = "https://letsfly.lk";
+
 export const contact = {
   phone: "+94 77 831 6020",
   phoneHref: "tel:+94778316020",
