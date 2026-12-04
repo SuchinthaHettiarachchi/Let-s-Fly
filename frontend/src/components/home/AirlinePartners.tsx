@@ -6,7 +6,7 @@ import { AirlineLogos } from "@/components/flights/AirlineLogos";
 
 export function AirlinePartners() {
   return (
-    <section className="border-y border-sand-300 bg-sand-50 py-16">
+    <section className="border-y border-sand-300 bg-sand-50 py-8 sm:py-16">
       <Container data-reveal className="mb-8 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
         <div className="flex flex-col gap-2">
           <Eyebrow>Airline partners</Eyebrow>

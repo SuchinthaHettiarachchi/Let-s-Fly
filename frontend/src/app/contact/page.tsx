@@ -66,7 +66,7 @@ export default async function ContactPage() {
         </ul>
       </Container>
 
-      <section className="bg-sand-50 py-16 lg:py-24">
+      <section className="bg-sand-50 py-8 sm:py-16 lg:py-24">
         <Container className="grid grid-cols-1 gap-8 lg:grid-cols-[1.1fr_1fr]">
           <div data-reveal className="rounded-2xl border border-sand-300 bg-white p-6 sm:p-8">
             <Eyebrow>Send a message</Eyebrow>
@@ -116,7 +116,7 @@ export default async function ContactPage() {
         </Container>
       </section>
       {sectionVisible && (
-      <section id="careers" className="scroll-mt-[110px] lg:scroll-mt-[156px] py-16 lg:py-24">
+      <section id="careers" className="scroll-mt-[110px] lg:scroll-mt-[156px] py-8 sm:py-16 lg:py-24">
         <Container className="flex flex-col gap-10">
           <div data-reveal className="mx-auto flex max-w-[620px] flex-col items-center gap-3 text-center">
             <SectionHeading eyebrow="Join our team" title="Build your career with us" centered />

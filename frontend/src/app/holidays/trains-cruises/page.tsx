@@ -45,13 +45,13 @@ export default async function TrainsCruisesPage() {
         sub="Reserved train seats on scenic routes like Kandy to Ella, plus ocean cruise holidays across Asia and beyond."
       />
 
-      <section className="py-14 lg:py-20">
+      <section className="py-8 sm:py-14 lg:py-20">
         <Container>
           <JourneyList journeys={journeys} />
         </Container>
       </section>
 
-      <section className="bg-sand-50 py-12 lg:py-14">
+      <section className="bg-sand-50 py-8 sm:py-12 lg:py-14">
         <Container>
           <ul className="grid grid-cols-1 gap-6 md:grid-cols-3">
             {journeyPerks.map((p, i) => (

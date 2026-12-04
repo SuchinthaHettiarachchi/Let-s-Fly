@@ -28,13 +28,13 @@ export default async function GalleryPage() {
         sub="See real moments from our Sri Lanka round trips, overseas holidays and group tours, captured by our travellers."
       />
 
-      <section className="py-14 lg:py-20">
+      <section className="py-8 sm:py-14 lg:py-20">
         <Container>
           <PhotoWall items={items} categories={categories} />
         </Container>
       </section>
 
-      <section className="pb-16 lg:pb-20">
+      <section className="pb-8 sm:pb-16 lg:pb-20">
         <Container>
           <div data-reveal className="flex flex-col items-start justify-between gap-6 on-dark rounded-2xl bg-navy-900 p-8 text-white sm:p-12 lg:flex-row lg:items-center">
             <div className="flex items-start gap-4">

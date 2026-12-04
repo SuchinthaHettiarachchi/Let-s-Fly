@@ -167,7 +167,7 @@ export function LatestPackages() {
   const scrollPills = (dir: 1 | -1) => pills.current?.scrollBy({ left: dir * 160, behavior: "smooth" });
 
   return (
-    <section id="packages" className="scroll-mt-[110px] lg:scroll-mt-[156px] pt-20 pb-12 lg:pt-[110px] lg:pb-14">
+    <section id="packages" className="scroll-mt-[110px] lg:scroll-mt-[156px] pt-8 sm:pt-20 pb-8 sm:pb-12 lg:pt-[110px] lg:pb-14">
       <Container>
         <div data-reveal className="mb-10 flex flex-col items-start justify-between gap-5 lg:flex-row lg:items-end">
           <SectionHeading eyebrow="Latest packages" title="Spend less. Travel more." />

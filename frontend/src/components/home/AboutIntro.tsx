@@ -14,7 +14,7 @@ const reviewerAvatars = [
 export async function AboutIntro() {
   const content = await getHomeAbout();
   return (
-    <section className="py-16 lg:py-20">
+    <section className="py-8 sm:py-16 lg:py-20">
       <Container className="grid grid-cols-1 items-center gap-16 lg:grid-cols-2 lg:gap-[72px]">
         <div data-reveal className="relative">
           {/* Brand film: plays silently on a loop, with no play button or controls. */}

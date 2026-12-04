@@ -31,7 +31,7 @@ export default async function VisaServicesPage() {
 
       <VisaTabs visas={visas} categories={categories} countries={countries} />
 
-      <section className="on-dark bg-navy-900 py-16 text-white lg:py-20">
+      <section className="on-dark bg-navy-900 py-8 sm:py-16 text-white lg:py-20">
         <Container className="flex flex-col gap-10">
           <div data-reveal className="flex flex-col items-center gap-2.5 text-center">
             <Eyebrow onDark>How it works</Eyebrow>
@@ -61,7 +61,7 @@ export default async function VisaServicesPage() {
         text="Tell us where you're going or why you're visiting Sri Lanka, and our visa team will confirm the documents you need."
       />
 
-      <div className="pt-16 lg:pt-[100px]">
+      <div className="pt-8 sm:pt-16 lg:pt-[100px]">
         <CtaBand />
       </div>
       <RevealOnScroll />

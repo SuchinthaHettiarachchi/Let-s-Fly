@@ -6,7 +6,7 @@ import { howItWorks } from "@/data/home";
 
 export function HowItWorks() {
   return (
-    <section className="pb-20 lg:pb-[110px]">
+    <section className="pb-8 sm:pb-20 lg:pb-[110px]">
       <Container className="grid grid-cols-1 items-center gap-10 lg:grid-cols-[0.8fr_1.6fr] lg:gap-16">
         <div data-reveal className="flex flex-col gap-4">
           <Eyebrow>How it works</Eyebrow>

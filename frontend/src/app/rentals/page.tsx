@@ -26,13 +26,13 @@ export default async function RentalsPage() {
         sub="Cars, vans and motorbikes for airport pickups, day trips and island tours, self-drive or with a trusted driver."
       />
 
-      <section className="py-14 lg:py-20">
+      <section className="py-8 sm:py-14 lg:py-20">
         <Container>
           <Fleet vehicles={vehicles} categories={categories} />
         </Container>
       </section>
 
-      <section className="bg-sand-50 py-16 lg:py-20">
+      <section className="bg-sand-50 py-8 sm:py-16 lg:py-20">
         <Container className="flex flex-col gap-8">
           <h2 data-reveal>Rental essentials</h2>
           <ul className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">

@@ -48,7 +48,7 @@ export function PageHero({
       {image && <Image src={image} alt="" fill preload sizes="100vw" className={`animate-zoom object-cover ${imagePosition}`} />}
       {overlay && <div className={`absolute inset-0 ${heroGradient}`} />}
       <Container
-        className={`relative flex min-h-[460px] flex-col justify-center gap-4 pt-14 ${overlapPadding[overlap]} text-white sm:min-h-[640px] lg:min-h-[660px] ${
+        className={`relative flex flex-col justify-start gap-4 pt-6 ${overlapPadding[overlap]} text-white sm:min-h-[640px] sm:justify-center sm:pt-14 lg:min-h-[660px] ${
           overlay ? "" : "[text-shadow:0_2px_12px_rgba(11,37,69,.7)]"
         }`}
       >

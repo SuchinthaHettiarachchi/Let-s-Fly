@@ -25,7 +25,7 @@ export default async function ProjectsPage() {
         title="Corporate MICE tourism, events and incentive travel"
         sub="Meetings, incentive trips, conferences and exhibitions planned end to end, from venues and flights to seamless group transfers."
       />
-      <section className="py-14 lg:py-20">
+      <section className="py-8 sm:py-14 lg:py-20">
         <Container>
           <ProjectGrid projects={projects} />
         </Container>

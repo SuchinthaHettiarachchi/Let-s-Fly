@@ -61,7 +61,7 @@ export default async function PackagePage({ params }: PageProps<"/packages/[slug
         </div>
       </Container>
 
-      <Container className="pt-8 pb-16 lg:pb-24">
+      <Container className="pt-8 pb-8 sm:pb-16 lg:pb-24">
         <div className="min-w-0 animate-rise [animation-delay:240ms]">
           <PackageTabs tabs={tabs} />
         </div>

@@ -46,7 +46,7 @@ export function Footer() {
         />
 
         <section aria-label="Smart travel starts here">
-          <Container className="pt-14 pb-9 sm:pt-16 sm:pb-12">
+          <Container className="pt-8 pb-8 sm:pt-16 sm:pb-12">
             <div className="flex flex-wrap items-center justify-between gap-6">
               <h2 className="m-0 max-w-[620px] text-h1 text-white">Smart travel starts here.</h2>
               <Link

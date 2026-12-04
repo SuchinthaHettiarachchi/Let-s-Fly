@@ -82,7 +82,7 @@ export function VisaTabs({ visas, categories, countries }: { visas: Visa[]; cate
         id={`panel-${tab}`}
         role="tabpanel"
         aria-labelledby={`tab-${tab}`}
-        className="animate-rise py-16 [animation-duration:.45s] lg:py-20"
+        className="animate-rise py-8 sm:py-16 [animation-duration:.45s] lg:py-20"
       >
         <Container className="flex flex-col gap-8">
           {tab === "outbound" ? (

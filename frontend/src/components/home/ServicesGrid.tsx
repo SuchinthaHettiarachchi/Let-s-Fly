@@ -41,7 +41,7 @@ export function ServicesGrid() {
   const loneLastCard = services.length % 2 === 1 && services.length % 3 === 1;
 
   return (
-    <section id="services" className="scroll-mt-[110px] lg:scroll-mt-[156px] bg-sand-50 py-16 lg:py-20">
+    <section id="services" className="scroll-mt-[110px] lg:scroll-mt-[156px] bg-sand-50 py-8 sm:py-16 lg:py-20">
       <Container>
         <div data-reveal>
         <SectionHeading

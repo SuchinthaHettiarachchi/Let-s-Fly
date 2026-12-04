@@ -8,7 +8,7 @@ import { durationShort, formatLKR } from "@/lib/package-format";
 export function RelatedPackages({ items }: { items: Package[] }) {
   if (!items.length) return null;
   return (
-    <section className="bg-sand-50 py-16 lg:py-20">
+    <section className="bg-sand-50 py-8 sm:py-16 lg:py-20">
       <Container>
         <h2 data-reveal className="mb-8">You may also like</h2>
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">

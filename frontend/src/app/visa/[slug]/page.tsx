@@ -66,7 +66,7 @@ export default async function VisaDetailPage({ params }: PageProps<"/visa/[slug]
         )}
       </PageHero>
 
-      <Container className="grid grid-cols-1 gap-10 py-14 lg:grid-cols-[minmax(0,1fr)_400px] lg:gap-12 lg:py-20">
+      <Container className="grid grid-cols-1 gap-10 py-8 sm:py-14 lg:grid-cols-[minmax(0,1fr)_400px] lg:gap-12 lg:py-20">
         <div className="flex flex-col gap-6">
           {docGroups.length > 0 && (
             <>

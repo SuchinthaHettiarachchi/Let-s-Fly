@@ -11,7 +11,7 @@ import { contact } from "@/data/site";
 export function Testimonials() {
   const { ref, prev, next } = useScroller<HTMLDivElement>();
   return (
-    <section className="overflow-hidden bg-sand-50 py-20 lg:py-[110px]">
+    <section className="overflow-hidden bg-sand-50 py-8 sm:py-20 lg:py-[110px]">
       <Container>
         <div data-reveal className="mb-10 flex flex-col items-start justify-between gap-5 sm:flex-row sm:items-end">
           <div className="flex flex-col gap-4">

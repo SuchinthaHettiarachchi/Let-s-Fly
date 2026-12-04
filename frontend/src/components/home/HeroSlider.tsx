@@ -77,7 +77,7 @@ export function HeroSlider() {
     <section
       aria-roledescription="carousel"
       aria-label="Featured holidays"
-      className="on-dark relative min-h-[560px] overflow-hidden bg-navy-900 sm:h-[640px] lg:h-[660px]"
+      className="on-dark relative overflow-hidden bg-navy-900 sm:h-[640px] lg:h-[660px]"
     >
       {slides.map((s, i) => {
         const first = i === 0;
@@ -122,7 +122,7 @@ export function HeroSlider() {
       })}
       <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgba(11,37,69,.5)_0%,rgba(11,37,69,.9)_100%)] sm:bg-[linear-gradient(90deg,rgba(11,37,69,.94)_0%,rgba(11,37,69,.78)_35%,rgba(19,87,155,.35)_70%,rgba(19,87,155,.1)_100%)]" />
 
-      <Container className={`relative flex h-full min-h-[560px] flex-col justify-center gap-5 py-16 text-white sm:min-h-0 sm:gap-[22px] sm:pt-0${hasLinks ? " pointer-events-none" : ""}`}>
+      <Container className={`relative flex h-full flex-col justify-start gap-5 pt-6 pb-16 text-white sm:justify-center sm:gap-[22px] sm:pt-0${hasLinks ? " pointer-events-none" : ""}`}>
         <Eyebrow onDark className="animate-rise">
           Your journey · Our passion
         </Eyebrow>

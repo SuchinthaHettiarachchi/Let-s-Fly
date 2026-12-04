@@ -11,7 +11,7 @@ import { defaultHotelBooking, type HotelBookingContent } from "@/lib/hotel-booki
 
 export function HotelBookings({ content = defaultHotelBooking }: { content?: HotelBookingContent }) {
   return (
-    <section id="hotels" className="scroll-mt-[110px] lg:scroll-mt-[156px] pb-20 lg:pb-[110px]">
+    <section id="hotels" className="scroll-mt-[110px] lg:scroll-mt-[156px] pb-8 sm:pb-20 lg:pb-[110px]">
       <Container data-reveal>
         <HotelBookingCard content={content} />
       </Container>

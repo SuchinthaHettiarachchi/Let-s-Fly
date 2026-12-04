@@ -39,7 +39,7 @@ export default async function AboutPage() {
       <section className="on-dark relative overflow-hidden bg-navy-900">
         <Image src="/images/banners/about.webp" alt="" fill preload sizes="100vw" className="animate-zoom object-cover" />
         <div className={`absolute inset-0 ${gradient}`} />
-        <Container className="relative flex min-h-[480px] flex-col justify-center gap-5 py-14 text-white sm:min-h-[640px] lg:min-h-[660px]">
+        <Container className="relative flex flex-col justify-start gap-5 pt-6 pb-14 text-white sm:min-h-[640px] sm:justify-center sm:py-14 lg:min-h-[660px]">
           <Breadcrumb items={[{ label: "Home", href: "/" }, { label: "About Us" }]} onDark />
           <Eyebrow onDark className="animate-rise">
             About Us
@@ -58,7 +58,7 @@ export default async function AboutPage() {
       </section>
 
       {/* 2. Vision & Mission: two photo panels side by side, text over a navy fade */}
-      <section className="pt-16 lg:pt-24">
+      <section className="pt-8 sm:pt-16 lg:pt-24">
         <Container className="grid grid-cols-1 gap-5 md:grid-cols-2">
           {visionMission.map((v, i) => (
             <div
@@ -85,7 +85,7 @@ export default async function AboutPage() {
       </section>
 
       {/* 3. Who we are */}
-      <section className="py-16 lg:py-24">
+      <section className="py-8 sm:py-16 lg:py-24">
         <Container className="grid grid-cols-1 items-center gap-14 lg:grid-cols-[1.1fr_1fr]">
           <div data-reveal className="flex flex-col gap-5">
             <Eyebrow>{who.eyebrow}</Eyebrow>
@@ -155,7 +155,7 @@ export default async function AboutPage() {
       </section>
 
       {/* 4. Our approach */}
-      <section className="bg-sand-50 py-16 lg:py-24">
+      <section className="bg-sand-50 py-8 sm:py-16 lg:py-24">
         <Container className="flex flex-col gap-10 lg:gap-14">
           <div data-reveal className="grid grid-cols-1 items-end gap-4 lg:grid-cols-2 lg:gap-16">
             <SectionHeading eyebrow="Our approach" title="Travel, The Way It Should Be" />
@@ -199,7 +199,7 @@ export default async function AboutPage() {
       </section>
 
       {/* 6. Under one roof */}
-      <section className="on-dark relative overflow-hidden bg-navy-900 py-20 text-white lg:py-28">
+      <section className="on-dark relative overflow-hidden bg-navy-900 py-8 sm:py-20 text-white lg:py-28">
         {/* Faint orbit rings behind the content */}
         <span
           aria-hidden="true"
@@ -254,7 +254,7 @@ export default async function AboutPage() {
       </section>
 
       {/* 7. Commitment */}
-      <section className="py-16 lg:py-24">
+      <section className="py-8 sm:py-16 lg:py-24">
         <Container className="flex flex-col gap-14">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-[1fr_1.3fr]">
             <div data-reveal className="flex flex-col gap-4">
@@ -299,7 +299,7 @@ export default async function AboutPage() {
       </section>
 
       {/* 8. Team */}
-      <section className="bg-sand-50 py-16 lg:py-24">
+      <section className="bg-sand-50 py-8 sm:py-16 lg:py-24">
         <Container className="flex flex-col gap-10">
           <div data-reveal className="mx-auto flex max-w-[620px] flex-col items-center gap-3 text-center">
             <SectionHeading eyebrow="The people behind your trip" title="Meet Our Team" centered />
@@ -314,7 +314,7 @@ export default async function AboutPage() {
       </section>
 
       {/* 9. Closing CTA */}
-      <section className="relative overflow-hidden bg-sun-400 py-20 lg:py-24">
+      <section className="relative overflow-hidden bg-sun-400 py-8 sm:py-20 lg:py-24">
         <span aria-hidden="true" className="absolute -top-[200px] -left-[160px] size-[640px] rounded-full border-[60px] border-navy-900/5" />
         <span aria-hidden="true" className="absolute -right-[120px] -bottom-[240px] size-[480px] rounded-full border-[50px] border-navy-900/5" />
         <Container data-reveal className="relative flex flex-col items-center gap-6 text-center text-navy-900">

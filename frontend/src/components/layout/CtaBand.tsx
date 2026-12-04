@@ -19,7 +19,7 @@ export function CtaBand({
   tone = "white",
 }: CtaBandProps) {
   return (
-    <section className={`pb-16 lg:pb-[100px] ${toneClass[tone]}`}>
+    <section className={`pb-8 sm:pb-16 lg:pb-[100px] ${toneClass[tone]}`}>
       <Container>
         <div data-reveal className="relative flex flex-col items-start justify-between gap-8 overflow-hidden rounded-2xl bg-sun-400 px-6 py-10 sm:px-10 lg:flex-row lg:items-center lg:gap-10 lg:px-16 lg:py-14">
           <div

@@ -15,7 +15,7 @@ export function LegalPage({
   children: React.ReactNode;
 }) {
   return (
-    <article className="pt-8 pb-20 lg:pb-24">
+    <article className="pt-8 pb-8 sm:pb-20 lg:pb-24">
       <Container>
         <Breadcrumb items={[{ label: "Home", href: "/" }, { label: title }]} />
         <div className="mx-auto max-w-[860px]">

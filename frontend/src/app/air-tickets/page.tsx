@@ -36,7 +36,7 @@ export default async function AirTicketsPage() {
         <PortalCard content={content} />
       </Container>
 
-      <section className="py-16 lg:py-20">
+      <section className="py-8 sm:py-16 lg:py-20">
         <Container className="flex flex-col gap-8">
           <div data-reveal className="flex flex-col items-start justify-between gap-3 sm:flex-row sm:items-end">
             <SectionHeading eyebrow="Popular routes" title="Top fares from Colombo" />
@@ -46,7 +46,7 @@ export default async function AirTicketsPage() {
         </Container>
       </section>
 
-      <section className="border-y border-sand-300 bg-sand-50 py-16 lg:py-20">
+      <section className="border-y border-sand-300 bg-sand-50 py-8 sm:py-16 lg:py-20">
         <Container className="flex flex-col gap-8">
           <div data-reveal>
             <SectionHeading eyebrow="Airline partners" title="We ticket with 40+ airlines" centered />
@@ -55,7 +55,7 @@ export default async function AirTicketsPage() {
         </Container>
       </section>
 
-      <section className="py-16 lg:py-20">
+      <section className="py-8 sm:py-16 lg:py-20">
         <Container>
           <ul className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {flightFeatures.map((f, i) => (

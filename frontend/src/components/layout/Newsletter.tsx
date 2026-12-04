@@ -43,7 +43,7 @@ export function Newsletter() {
   }
 
   return (
-    <section aria-labelledby="newsletter-title" className="bg-white py-12 sm:py-[72px]">
+    <section aria-labelledby="newsletter-title" className="bg-white py-8 sm:py-[72px]">
       <Container>
         <div className="relative overflow-hidden rounded-3xl bg-sand-100 px-5 py-14 text-center min-[900px]:px-6 min-[900px]:py-[72px]">
           {avatars.map((a) => (

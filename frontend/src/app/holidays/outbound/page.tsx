@@ -37,7 +37,7 @@ export default async function OutboundPage() {
         sub="Group and private holidays to Asia, the Middle East and Europe, with flights, hotels and visas arranged together."
       />
 
-      <section className="py-16 lg:py-20">
+      <section className="py-8 sm:py-16 lg:py-20">
         <Container className="flex flex-col gap-8">
           <div data-reveal>
             <SectionHeading eyebrow="Choose a region" title="Where to next?" />
@@ -46,7 +46,7 @@ export default async function OutboundPage() {
         </Container>
       </section>
 
-      <section className="bg-sand-50 py-16 lg:py-20">
+      <section className="bg-sand-50 py-8 sm:py-16 lg:py-20">
         <Container className="grid grid-cols-1 items-center gap-10 lg:grid-cols-[1fr_1.6fr] lg:gap-14">
           <div data-reveal className="flex flex-col gap-4">
             <Eyebrow>Why Let&apos;s Fly</Eyebrow>
