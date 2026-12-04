@@ -4,8 +4,7 @@ import type { NextRequest } from "next/server";
 const PUBLIC_SITE = "https://letsfly.lk";
 
 function isCmsHost(hostname: string) {
-  const host = hostname.toLowerCase();
-  return host === "cms.letsfly.lk" || host.startsWith("cms.");
+  return hostname.toLowerCase().startsWith("cms.");
 }
 
 function isCmsPath(pathname: string) {
@@ -14,7 +13,8 @@ function isCmsPath(pathname: string) {
 
 export function proxy(request: NextRequest) {
   const { pathname, search } = request.nextUrl;
-  const hostname = request.nextUrl.hostname;
+  // The Host header, not nextUrl.hostname: behind nginx that one is always "localhost".
+  const hostname = request.headers.get("host") ?? request.nextUrl.hostname;
 
   if (isCmsHost(hostname)) {
     if (pathname === "/") {
